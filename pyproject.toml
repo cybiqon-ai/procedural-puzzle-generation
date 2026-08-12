@@ -1,0 +1,14 @@
+[project]
+name = "puzzlegen"
+version = "0.1.0"
+description = "Procedural generation of sliding-block puzzles with a verified difficulty"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = []          # stdlib only, on purpose: clone and run
+
+[project.urls]
+Write-up = "https://cybiqon.in/lab/puzzle-generator-random-walk-doesnt-work"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
